@@ -15,16 +15,16 @@ Catatan lisensi Lemo-Opuscar: kodenya MIT, dokumentasi dan prompt gayanya CC BY-
 
 ## 2. Skill buatan workflow ini, bisa dibagikan
 
-Skill berikut isinya aturan kerja umum, bukan data pribadi. Orang lain bisa memakainya dengan menyesuaikan aturan di dalamnya ke kebutuhan mereka:
+Skill berikut isinya aturan kerja umum, bukan data pribadi. File-nya ada di repo ini, klik namanya. Orang lain bisa memakainya dengan menyesuaikan aturan di dalamnya ke kebutuhan mereka, lalu menyimpannya sebagai `SKILL.md` di folder skill mereka:
 
 | Skill | Untuk apa | Syarat pakai |
 |---|---|---|
-| Campaign Series Angle Novelty | Memastikan angle konten baru beda wilayah, lensa, dan struktur dari konten sebelumnya | Catatan konten terakhir project yang sama |
-| Nucleus Campaign Onboarding | Membaca campaign Nucleus utuh sebelum menyusun rencana slot | Akses halaman campaign di nucleus.codes |
-| Promo Video from Tweet | Membuat video promo pendek dari tweet, brief, screenshot, atau rekaman | Tool render video dan narasi |
-| Session-Gated Portal Checks | Mengecek portal yang butuh login atau connect wallet dengan aman | Browser dengan sesi login pengguna |
-| X Reply Queue | Membalas antrean link tweet secara massal dengan aturan bahasa dan deduplikasi | Akun X sendiri, aturan reply disesuaikan |
-| Monid | Menjalankan endpoint data dan scraping berbayar per panggilan | Akun dan API key Monid sendiri, saldo wallet sendiri |
+| [Campaign Series Angle Novelty](skill-campaign-series-angle-novelty.md) | Memastikan angle konten baru beda wilayah, lensa, dan struktur dari konten sebelumnya | Catatan konten terakhir project yang sama |
+| [Nucleus Campaign Onboarding](skill-nucleus-campaign-onboarding.md) | Membaca campaign Nucleus utuh sebelum menyusun rencana slot | Akses halaman campaign di nucleus.codes |
+| [Promo Video from Tweet](skill-promo-video-from-tweet.md) | Membuat video promo pendek dari tweet, brief, screenshot, atau rekaman | Tool render video dan narasi |
+| [Session-Gated Portal Checks](skill-session-gated-portal-checks.md) | Mengecek portal yang butuh login atau connect wallet dengan aman | Browser dengan sesi login pengguna |
+| [X Reply Queue](skill-x-reply-queue.md) | Membalas antrean link tweet secara massal dengan aturan bahasa dan deduplikasi | Akun X sendiri, aturan reply disesuaikan |
+| [Monid](skill-monid.md) | Menjalankan endpoint data dan scraping berbayar per panggilan | Akun dan API key Monid sendiri, saldo wallet sendiri |
 
 ## 3. Tool terbuka, siapa pun bisa pasang
 
