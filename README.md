@@ -6,6 +6,8 @@ Dokumen ini merangkum skill dan tool yang dipakai dalam workflow konten Web3: ri
 
 Catatan penting: angka katalog di bawah adalah yang tersedia di sistem. Tidak semuanya terhubung atau dipakai setiap hari. Yang benar-benar jadi tulang punggung workflow adalah custom skill dan tool produksi lokal.
 
+Mau meniru workflow ini? Lihat [Skill dan Tool yang Bisa Dipakai Orang Lain](BISA-DIPAKAI-ORANG-LAIN.md).
+
 ## 1. Custom Skill (8, dibuat untuk workflow ini)
 
 | Skill | Fungsi |
