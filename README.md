@@ -20,6 +20,8 @@ Mau meniru workflow ini? Lihat [Skill dan Tool yang Bisa Dipakai Orang Lain](BIS
 | `promo_video_from_tweet` | Membuat video promo campaign pendek dari tweet, brief, screenshot, atau rekaman |
 | `session_gated_portal_checks` | Mengecek portal yang butuh login atau connect wallet, dan membedakan data publik dari data sesi login |
 | `reel-skills-*` (73 folder, terpasang 30 Des 2026) | 66 style pack video vertikal pendek dari satyaxbt/reel-skills (MIT), plus skill inti choose-style, house-rules, qa-gate, failure-log, host-corner, word-highlight-caption, dan runtime kit. Sumber: github.com/satyaxbt/reel-skills |
+| `magic-ui`, `react-bits`, `animate-ui` | Skill agent resmi dari tiga library UI animasi (terpasang 30 Des 2026 dari repo aslinya) |
+| `ui_motion_libraries` | Pemilih dan aturan aman memakai 9 library UI motion: Magic UI, React Bits, Animate UI, Motion, NumberFlow, dnd kit, Liquid Glass React, Affect UI, bezier-easing |
 | `monid` | Menjalankan endpoint data, scraping, enrichment, dan generasi berbayar per panggilan lewat Monid, hanya bila tool khusus tidak ada dan biaya disetujui dulu |
 
 ## 2. System Skill (59 tersedia)
@@ -80,5 +82,6 @@ Skill yang sumbernya dari GitHub:
 - Lemo-Opuscar, dari github.com/lemomo-ai/lemo-opuscar, diaudit dulu sebagai source-only sebelum dipasang
 - Motion Prompt, dari showheyohtaki.github.io/motion-prompt
 - reel-skills, dari github.com/satyaxbt/reel-skills (MIT), 66 style pack plus 6 skill inti, terpasang 30 Des 2026
+- Skill Magic UI, React Bits, dan Animate UI dari repo aslinya, terpasang 30 Des 2026; enam library UI lain di daftar ui_motion_libraries dipakai lewat dokumentasinya
 
 Aturan keamanan yang berlaku untuk repo dari luar: unduh hanya dari sumber resmi yang terverifikasi, sebagai source saja, periksa dependensi sebelum menjalankan installer apa pun, dan kredensial selalu lewat Secure Vault, tidak pernah plaintext di chat atau file.
