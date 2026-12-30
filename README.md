@@ -1,6 +1,6 @@
 # Rangkuman Skill dan Tool
 
-Diperbarui: 20 Desember 2026
+Diperbarui: 30 Desember 2026
 
 Dokumen ini merangkum skill dan tool yang dipakai dalam workflow konten Web3: riset campaign, produksi video, screenshot bukti, narasi suara, penulisan post X, dan pengelolaan antrean reply. Bagian terakhir khusus membahas tool untuk GitHub.
 
@@ -8,7 +8,7 @@ Catatan penting: angka katalog di bawah adalah yang tersedia di sistem. Tidak se
 
 Mau meniru workflow ini? Lihat [Skill dan Tool yang Bisa Dipakai Orang Lain](BISA-DIPAKAI-ORANG-LAIN.md).
 
-## 1. Custom Skill (8, dibuat untuk workflow ini)
+## 1. Custom Skill (8 buatan workflow ini, ditambah reel-skills)
 
 | Skill | Fungsi |
 |---|---|
@@ -19,6 +19,7 @@ Mau meniru workflow ini? Lihat [Skill dan Tool yang Bisa Dipakai Orang Lain](BIS
 | `nucleus_campaign_onboarding` | Membaca campaign Nucleus secara utuh (semua tab, scoring, tips, reward table) sebelum menyusun rencana slot konten |
 | `promo_video_from_tweet` | Membuat video promo campaign pendek dari tweet, brief, screenshot, atau rekaman |
 | `session_gated_portal_checks` | Mengecek portal yang butuh login atau connect wallet, dan membedakan data publik dari data sesi login |
+| `reel-skills-*` (73 folder, terpasang 30 Des 2026) | 66 style pack video vertikal pendek dari satyaxbt/reel-skills (MIT), plus skill inti choose-style, house-rules, qa-gate, failure-log, host-corner, word-highlight-caption, dan runtime kit. Sumber: github.com/satyaxbt/reel-skills |
 | `monid` | Menjalankan endpoint data, scraping, enrichment, dan generasi berbayar per panggilan lewat Monid, hanya bila tool khusus tidak ada dan biaya disetujui dulu |
 
 ## 2. System Skill (59 tersedia)
@@ -78,5 +79,6 @@ Skill yang sumbernya dari GitHub:
 
 - Lemo-Opuscar, dari github.com/lemomo-ai/lemo-opuscar, diaudit dulu sebagai source-only sebelum dipasang
 - Motion Prompt, dari showheyohtaki.github.io/motion-prompt
+- reel-skills, dari github.com/satyaxbt/reel-skills (MIT), 66 style pack plus 6 skill inti, terpasang 30 Des 2026
 
 Aturan keamanan yang berlaku untuk repo dari luar: unduh hanya dari sumber resmi yang terverifikasi, sebagai source saja, periksa dependensi sebelum menjalankan installer apa pun, dan kredensial selalu lewat Secure Vault, tidak pernah plaintext di chat atau file.

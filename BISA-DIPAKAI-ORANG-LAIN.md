@@ -1,6 +1,6 @@
 # Skill dan Tool yang Bisa Dipakai Orang Lain
 
-Diperbarui: 20 Desember 2026
+Diperbarui: 30 Desember 2026
 
 Dari semua skill dan tool di [README](README.md), ini yang bisa dipakai orang lain, dibagi menurut cara mendapatkannya. Yang tidak masuk daftar ini berarti terikat akun, suara, atau file pribadi pemilik workflow ini.
 
@@ -9,6 +9,7 @@ Dari semua skill dan tool di [README](README.md), ini yang bisa dipakai orang la
 | Skill / Tool | Untuk apa | Ambil di mana |
 |---|---|---|
 | Lemo-Opuscar | Membuat film pendek sepenuhnya dengan kode dalam 99 gaya film, tanpa model video generatif | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
+| reel-skills | 66 gaya video vertikal pendek untuk agent, tiap gaya ada contoh 24 detik, storyboard, dan SKILL.md, plus skill inti pemilih gaya, QA gate, dan caption per kata. Lisensi MIT | [github.com/satyaxbt/reel-skills](https://github.com/satyaxbt/reel-skills) |
 | Motion Prompt | Pustaka bernomor gerakan kamera, transisi, dan motion graphics untuk dipilih lalu dibangun ulang | [github.com/showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) dan [showheyohtaki.github.io/motion-prompt](https://showheyohtaki.github.io/motion-prompt) |
 
 Catatan lisensi Lemo-Opuscar: kodenya MIT, dokumentasi dan prompt gayanya CC BY-NC 4.0 dengan izin tertulis memakai untuk membuat film sendiri termasuk film komersial, tetapi dokumentasinya tidak boleh didistribusikan ulang atau dijual. Film yang dibuat dengannya sepenuhnya milik pembuatnya. Karena itu ambil langsung dari repo aslinya, bukan dari salinan di repo ini.
@@ -48,4 +49,4 @@ Skill berikut isinya aturan kerja umum, bukan data pribadi. File-nya ada di repo
 
 ## Ringkasnya
 
-Kalau orang lain mau meniru workflow ini, bahan publiknya adalah: Lemo-Opuscar dan Motion Prompt dari repo aslinya, enam skill buatan di atas, lalu FFmpeg, Python, Node.js, dan XTTS v2 dengan suara mereka sendiri.
+Kalau orang lain mau meniru workflow ini, bahan publiknya adalah: Lemo-Opuscar, Motion Prompt, dan reel-skills dari repo aslinya, enam skill buatan di atas, lalu FFmpeg, Python, Node.js, dan XTTS v2 dengan suara mereka sendiri.
